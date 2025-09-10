@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedHot Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="gobal.css">
+</head>
+
+<body>
+
+    <div id="nav"></div>
+
+    <div id="index" class="px-80">
+        <H1 class="p-10 font-display mt-40 text-8xl text-center border-2 py-40 rounded-full">NU Inbound Outbound </H1>
+    </div>
+
+
+    <script>
+        fetch("../component/nav.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("nav").innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

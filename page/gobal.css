@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+
+@theme {
+    --color-mainpink: #FFB8E0;
+    --font-display: 'JetBrains Mono';
+}
+
+
+nav {
+
+    font-family: 'JetBrains Mono'
+
+}
+ 
+div {
+    font-family: 'JetBrains Mono'
+}

@@ -8,17 +8,17 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body>
+<body class="bg-gray-300">
     <div id="nav"></div>
 
-    <div class="flex items-center m-5 space-x-3 ">
+    <div class="flex items-center m-5 space-x-3 justify-center">
         <label class="relative inline-flex items-center cursor-pointer">
             <input type="checkbox" value="" class="sr-only peer" id="modeToggle">
             <div
-                class="w-56 h-14 bg-gray-300 peer-focus:outline-none rounded-full peer peer-checked:bg-[#780000] transition-all duration-300">
+                class="w-80 h-14 bg-gray-500 peer-focus:outline-none rounded-full peer peer-checked:bg-[#780000] transition-all duration-300">
             </div>
             <div class=" absolute left-2 top-2 w-40 h-10 flex items-center justify-center text-black
-                font-semibold bg-white rounded-full peer-checked:translate-x-12 transition-transform duration-300">
+                font-semibold bg-white rounded-full peer-checked:translate-x-36 transition-transform duration-300">
                 <h1 class="text-3xl" id="toggleText">
                     Inbound
                 </h1>
@@ -27,178 +27,114 @@
     </div>
 
 
-    <div id="inbound-form" class="bg-red-300 m-10">
+    <div class="data-entry flex justify-center">
+        <form id="exchange-form" class="bg-white shadow p-6 mt-0 m-10 rounded-lg space-y-3">
 
-        <label for="name">Name
-            <input type="text" id="name" name="name" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="studentId">Student ID
-            <input type="text" id="studentId" name="studentId" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="email">Email
-            <input type="email" id="email" name="email" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="phone">Phone
-            <input type="tel" id="phone" name="phone" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="major">Major
-            <select name="major" id="major" class="border border-gray-300 rounded p-2 ">
-                <option value="" disabled selected>Select major</option>
-                <option value="ce">Civil Engineering</option>
-                <option value="ie">Industrial Engineering</option>
-                <option value="me">Mechanical Engineering</option>
-                <option value="ee">Electrical Engineering</option>
-                <option value="cpe">Computer Engineering</option>
-                <option value="envi">Environmental Engineering</option>
-                <option value="mate">Materials Engineering</option>
-                <option value="chem">Chemical Engineering</option>
-                <option value="iie">Intelligent Innovation Engineering</option>
-            </select>
-        </label>
-        <label for="year">Year
-            <select name="year" id="year" class="border border-gray-300 rounded p-2 ">
-                <option value="" disabled selected>Select year</option>
-                <option value="1">1st Year</option>
-                <option value="2">2nd Year</option>
-                <option value="3">3rd Year</option>
-                <option value="4">4th Year</option>
-                <option value="5">5th Year</option>
-                <option value="6">6th Year</option>
-                <option value="7">7th Year</option>
-                <option value="8">8th Year</option>
-            </select>
-        </label>
-        <label for="adviser">Adviser
-            <input type="text" id="adviser" name="adviser" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="funder">Funder
-            <input type="text" id="funder" name="funder" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="project">Project
-            <input type="text" id="project" name="project" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="budget">Budget
-            <input type="text" id="budget" name="budget" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="country">Form Country
-            <input type="text" id="country" name="country" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="university">Form University
-            <input type="text" id="university" name="university" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="residence">Residence
-            <input type="text" id="residence" name="residence" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="passportNumber">Passport Number
-            <input type="text" id="passportNumber" name="passportNumber" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="fromdate">Duration : From Date
-            <input type="date" id="fromdate" name="fromdate" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="todate">Duration : To Date
-            <input type="date" id="todate" name="todate" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="details">More Details
-            <textarea id="details" name="details" class="border border-gray-300 rounded p-2 "></textarea>
-        </label>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+                <label>Name
+                    <input type="text" name="name" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label>Student ID
+                    <input type="text" name="studentId" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label>Email
+                    <input type="email" name="email" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label>Phone
+                    <input type="tel" name="phone" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label>Major
+                    <select name="major" class="border border-gray-300 rounded p-2 w-full" required>
+                        <option value="" disabled selected>Select major</option>
+                        <option value="ce">Civil Engineering</option>
+                        <option value="ie">Industrial Engineering</option>
+                        <option value="me">Mechanical Engineering</option>
+                        <option value="ee">Electrical Engineering</option>
+                        <option value="cpe">Computer Engineering</option>
+                        <option value="envi">Environmental Engineering</option>
+                        <option value="mate">Materials Engineering</option>
+                        <option value="chem">Chemical Engineering</option>
+                        <option value="iie">Intelligent Innovation Engineering</option>
+                    </select>
+                </label>
+                <label>Year
+                    <select name="year" class="border border-gray-300 rounded p-2 w-full" required>
+                        <option value="" disabled selected>Select year</option>
+                        <option value="1">1st Year</option>
+                        <option value="2">2nd Year</option>
+                        <option value="3">3rd Year</option>
+                        <option value="4">4th Year</option>
+                        <option value="5">5th Year</option>
+                        <option value="6">6th Year</option>
+                        <option value="7">7th Year</option>
+                        <option value="8">8th Year</option>
+                    </select>
+                </label>
+                <label>Adviser
+                    <input type="text" name="adviser" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label>Funder
+                    <input type="text" name="funder" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label>Project
+                    <input type="text" name="project" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label>Budget
+                    <input type="text" name="budget" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label id="country-label">Form Country
+                    <input type="text" name="country" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label id="university-label">Form University
+                    <input type="text" name="university" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label>Residence
+                    <input type="text" name="residence" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label>Passport Number
+                    <input type="text" name="passportNumber" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label>Duration : From Date
+                    <input type="date" name="fromdate" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label>Duration : To Date
+                    <input type="date" name="todate" class="border border-gray-300 rounded p-2 w-full" required>
+                </label>
+                <label class="col-span-1 md:col-span-2">More Details
+                    <textarea name="details" class="border border-gray-300 rounded p-4 w-full"></textarea>
+                </label>
 
+            </div>
+            <button
+                class="mt-4 bg-[#780000] text-white px-4 py-2 rounded hover:bg-red-800 transition w-full">Submit</button>
+        </form>
     </div>
-
-    <div id="outbound-form" class="bg-amber-300 m-10">
-
-        <label for="name">Name
-            <input type="text" id="name" name="name" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="studentId">Student ID
-            <input type="text" id="studentId" name="studentId" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="email">Email
-            <input type="email" id="email" name="email" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="phone">Phone
-            <input type="tel" id="phone" name="phone" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="major">Major
-            <select name="major" id="major" class="border border-gray-300 rounded p-2 ">
-                <option value="" disabled selected>Select major</option>
-                <option value="ce">Civil Engineering</option>
-                <option value="ie">Industrial Engineering</option>
-                <option value="me">Mechanical Engineering</option>
-                <option value="ee">Electrical Engineering</option>
-                <option value="cpe">Computer Engineering</option>
-                <option value="envi">Environmental Engineering</option>
-                <option value="mate">Materials Engineering</option>
-                <option value="chem">Chemical Engineering</option>
-                <option value="iie">Intelligent Innovation Engineering</option>
-            </select>
-        </label>
-        <label for="year">Year
-            <select name="year" id="year" class="border border-gray-300 rounded p-2 ">
-                <option value="" disabled selected>Select year</option>
-                <option value="1">1st Year</option>
-                <option value="2">2nd Year</option>
-                <option value="3">3rd Year</option>
-                <option value="4">4th Year</option>
-                <option value="5">5th Year</option>
-                <option value="6">6th Year</option>
-                <option value="7">7th Year</option>
-                <option value="8">8th Year</option>
-            </select>
-        </label>
-        <label for="adviser">Adviser
-            <input type="text" id="adviser" name="adviser" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="funder">Funder
-            <input type="text" id="funder" name="funder" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="project">Project
-            <input type="text" id="project" name="project" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="budget">Budget
-            <input type="text" id="budget" name="budget" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="country">Host Country
-            <input type="text" id="country" name="country" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="university">Host University
-            <input type="text" id="university" name="university" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="residence">Residence
-            <input type="text" id="residence" name="residence" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="passportNumber">Passport Number
-            <input type="text" id="passportNumber" name="passportNumber" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="fromdate">Duration : From Date
-            <input type="date" id="fromdate" name="fromdate" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="todate">Duration : To Date
-            <input type="date" id="todate" name="todate" class="border border-gray-300 rounded p-2 ">
-        </label>
-        <label for="details">More Details
-            <textarea id="details" name="details" class="border border-gray-300 rounded p-2 "></textarea>
-        </label>
-
-    </div>
-
-
 
     <script>
         fetch("../component/nav.html")
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById("nav").innerHTML = data;
-            });
+            .then(r => r.text())
+            .then(d => document.getElementById("nav").innerHTML = d);
 
         const toggle = document.getElementById("modeToggle");
         const text = document.getElementById("toggleText");
+        const countryLabel = document.getElementById("country-label");
+        const universityLabel = document.getElementById("university-label");
+        const formType = document.getElementById("formType");
 
         toggle.addEventListener("change", () => {
             if (toggle.checked) {
                 text.textContent = "Outbound";
+                countryLabel.firstChild.textContent = "Host Country ";
+                universityLabel.firstChild.textContent = "Host University ";
+                formType.value = "outbound";
             } else {
                 text.textContent = "Inbound";
+                countryLabel.firstChild.textContent = "Form Country ";
+                universityLabel.firstChild.textContent = "Form University ";
+                formType.value = "inbound";
             }
+
+
         });
     </script>
 </body>

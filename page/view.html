@@ -11,11 +11,37 @@
 <body>
     <div id="nav"></div>
 
-    <div></div>
+    <div class="text-end p-5 m-8 mr-20 mt-20 justify-end">
+        <h1>Data in Storage</h1>
+    </div>
+
+    <div class="container">
+        <div class="view-container bg-amber-200 m-10">
+            <h1 class="text-4xl font-bold text-center p-5">View Submitted Data</h1>
+            <div class="overflow-x-auto">
+                <table class="min-w-full bg-white border border-gray-300">
+                    <thead>
+                        <tr class="bg-gray-200">
+
+                            <th class="py-2 px-4 border-b border-gray-300 border">No.</th>
+                            <th class="py-2 px-4 border-b border-gray-300 border">Name</th>
+                            <th class="py-2 px-4 border-b border-gray-300 border">Email</th>
+                            <th class="py-2 px-4 border-b border-gray-300 border">Phone</th>
+                            <th class="py-2 px-4 border-b border-gray-300 border">Passport</th>
+                            <th class="py-2 px-4 border-b border-gray-300 border">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dataBody">
+                        <!-- Data rows will be inserted here dynamically -->
+                    </tbody>
+            </div>
+        </div>
+
+    </div>
+
 
     <script>
-        fetch("../component/nav.html")
-            .then(response => response.text())
+        fetch(" ../component/nav.html").then(response => response.text())
             .then(data => {
                 document.getElementById("nav").innerHTML = data;
             });
